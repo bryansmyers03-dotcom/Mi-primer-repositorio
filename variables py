@@ -1,0 +1,33 @@
+#esto es un comentario de una linea
+"y esto es un "
+"comentario de varias lineas"
+
+#inicializando variables
+nombre="nombre del estudiante"
+edad=14
+estado=True
+nota=49.6
+
+#mostrar contenido de las variables print()
+print(nombre)
+print(edad)
+print(estado)
+print(nota)
+
+#que tipo de daato tiene cada variable
+print(type(nombre))
+print(type(edad))
+print(type(estado))
+print(type(nota))
+
+#en este espacio vamos a utilizar la funcion input para recoger datos por medio del teclado
+nombre=input("deposita tu nombre completo a continuacion:")
+edad=input("que edad tienes?")
+estado=input("en que estado te encuetras?")
+nota=input("cual es tu nota?")
+
+#para visualizar que guardemos en las variables anteriores
+print("Hola,",nombre,"un gusto tenerte aqui :)")
+print("tu edad es:",edad,"wow no tienes 50 años como en el video :o")
+print("tu estado es:",estado,)
+print("tu nota es:",nota,"puedes hacerlo mejor la proxima vez :)")
